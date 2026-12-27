@@ -1,5 +1,5 @@
 <p align="center">
-  <img src=".github/assets/banner.svg" width="100%" alt="UI/UX Design Skills: 22 design skills for Claude Code, sorted into five categories">
+  <picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.svg"><img src=".github/assets/banner-light.svg" width="100%" alt="UI/UX Design Skills"></picture>
 </p>
 
 <p align="center">
@@ -14,9 +14,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Skills-22-1f2937?style=flat-square" alt="Skills 22">
-  <img src="https://img.shields.io/badge/Claude_Code-1f2937?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
-  <img src="https://img.shields.io/badge/Windows,_macOS,_Linux-1f2937?style=flat-square" alt="Windows, macOS, Linux">
+  <img src="https://img.shields.io/badge/Skills-22-1f2937?style=flat-square&labelColor=1f2937" alt="Skills 22">
+  <img src="https://img.shields.io/badge/Claude_Code-1f2937?style=flat-square&labelColor=1f2937&logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Windows,_macOS,_Linux-1f2937?style=flat-square&labelColor=1f2937" alt="Windows, macOS, Linux">
 </p>
 
 **Collected and organised by S. M. Monowar Kayser** ([@Monokayser](https://github.com/Monokayser)).
