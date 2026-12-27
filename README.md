@@ -1,6 +1,23 @@
-# UI/UX Design Skills for Claude Code
+<p align="center">
+  <img src=".github/assets/banner.svg" width="100%" alt="UI/UX Design Skills: 22 design skills for Claude Code, sorted into five categories">
+</p>
 
-A curated, organised collection of 22 skills that help Claude design, build and review professional interfaces for web, mobile and desktop.
+<p align="center">
+  A curated collection that helps Claude design, build and review interfaces for web, mobile and desktop.
+</p>
+
+<p align="center">
+  <a href="#install"><b>Install</b></a> ·
+  <a href="#skills">Browse the skills</a> ·
+  <a href="#suggested-workflow">Workflow</a> ·
+  <a href="THIRD_PARTY_NOTICES.md">Credits</a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Skills-22-1f2937?style=flat-square" alt="Skills 22">
+  <img src="https://img.shields.io/badge/Claude_Code-1f2937?style=flat-square&logo=claude&logoColor=white" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Windows,_macOS,_Linux-1f2937?style=flat-square" alt="Windows, macOS, Linux">
+</p>
 
 **Collected and organised by S. M. Monowar Kayser** ([@Monokayser](https://github.com/Monokayser)).
 The skills themselves were written by their original authors, who are credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
