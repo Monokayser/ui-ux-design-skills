@@ -1,0 +1,4 @@
+Source: https://github.com/addyosmani/web-quality-skills
+Path: skills/accessibility
+Commit: afa8da942115f2961fdbfa80807ea0b232ff6c00
+Installed: 2026-12-28

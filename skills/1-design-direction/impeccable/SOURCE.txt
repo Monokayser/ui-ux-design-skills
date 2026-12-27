@@ -1,0 +1,5 @@
+Source: https://github.com/pbakaus/impeccable
+Path: .claude/skills/impeccable
+Commit: 6e7765487e0753ba4ac7fd9cd8af6b6086e7d78a
+Installed: 2026-12-28
+Note: scripts/impeccable and scripts/impeccable.cmd omitted on purpose (they download and run a native binary).

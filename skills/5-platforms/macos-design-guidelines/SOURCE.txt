@@ -1,0 +1,4 @@
+Source: https://github.com/ehmo/platform-design-skills
+Path: skills/macos
+Commit: 571fd52e2d9705253a73b8f919a424ff95ad5bbe
+Installed: 2026-12-28
