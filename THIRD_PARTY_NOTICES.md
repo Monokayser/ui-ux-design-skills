@@ -1,6 +1,6 @@
 # Third-party notices
 
-Except for `human-writing`, every skill here was written by the authors below, not by the collection author. Each folder has a `SOURCE.txt`, and a licence file where the source supplied one.
+Except for `human-writing` and `design-md-library`, every skill here was written by the authors below, not by the collection author. Each folder has a `SOURCE.txt`, and a licence file where the source supplied one.
 
 **Non-commercial skills:** `academic-paper`, `academic-paper-reviewer`, `academic-pipeline`, `deep-research`, `sr-screener` and the `lemo-opuscar` docs are licensed CC BY-NC 4.0. Check their licences before any commercial use.
 
@@ -21,6 +21,7 @@ Except for `human-writing`, every skill here was written by the authors below, n
 | [ui-research](skills/01-design-direction/ui-research) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `3ee2f06` |
 | [prototype](skills/01-design-direction/prototype) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `3ee2f06` |
 | [learn-taste](skills/01-design-direction/learn-taste) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `3ee2f06` |
+| [design-md-library](skills/01-design-direction/design-md-library) | S. M. Monowar Kayser | Collection author's own; the library it downloads is under the [getdesign.md licence](https://getdesign.md/license) | not applicable |
 | [emil-design-eng](skills/02-motion-and-interaction/emil-design-eng) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `3ee2f06` |
 | [apple-design](skills/02-motion-and-interaction/apple-design) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `3ee2f06` |
 | [improve-animations](skills/02-motion-and-interaction/improve-animations) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `3ee2f06` |

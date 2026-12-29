@@ -2,3 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 Thumbs.db
+
+# Downloaded by the skill; its licence does not allow republishing
+skills/01-design-direction/design-md-library/library/

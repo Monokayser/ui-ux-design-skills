@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  284 skills that help Claude design, build and review interfaces, plan, test and ship software, and work on SEO, writing and research.
+  285 skills that help Claude design, build and review interfaces, plan, test and ship software, and work on SEO, writing and research.
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Skills-284-1f2937?style=flat-square&labelColor=1f2937" alt="Skills 284">
+  <img src="https://img.shields.io/badge/Skills-285-1f2937?style=flat-square&labelColor=1f2937" alt="Skills 285">
   <img src="https://img.shields.io/badge/Claude_Code-1f2937?style=flat-square&labelColor=1f2937&logo=claude&logoColor=white" alt="Claude Code">
   <img src="https://img.shields.io/badge/Windows,_macOS,_Linux-1f2937?style=flat-square&labelColor=1f2937" alt="Windows, macOS, Linux">
 </p>
@@ -26,7 +26,7 @@ Almost all of the skills were written by other authors, who are credited in [THI
 
 Clone the repository, then run the installer from its folder.
 
-**Installing by category is recommended.** Claude reads a short description of every installed skill, so all 284 at once can crowd out the ones you need.
+**Installing by category is recommended.** Claude reads a short description of every installed skill, so all 285 at once can crowd out the ones you need.
 
 Windows (PowerShell):
 
@@ -46,7 +46,7 @@ Use any part of a category name from the table below, or leave it out to install
 
 | Category | Skills | What it covers |
 |---|---|---|
-| [1. Design direction](CATALOG.md#1-design-direction) | 13 | Overall look and feel, page design and prototyping |
+| [1. Design direction](CATALOG.md#1-design-direction) | 14 | Overall look and feel, page design and prototyping |
 | [2. Motion and interaction](CATALOG.md#2-motion-and-interaction) | 10 | Animation, gestures and interface detail |
 | [3. GSAP animation](CATALOG.md#3-gsap-animation) | 8 | Official GSAP skills for web animation |
 | [4. Quality and accessibility](CATALOG.md#4-quality-and-accessibility) | 6 | Reviews, testing and WCAG checks |
@@ -75,6 +75,7 @@ See [CATALOG.md](CATALOG.md) for every skill with a short description.
 | Goal | Skills |
 |---|---|
 | Design a new interface | `frontend-design`, `ui-ux-pro-max`, `impeccable` |
+| Start from a proven look | `design-md-library` |
 | Add motion | `emil-design-eng`, `gsap-core` |
 | Check quality | `accessibility`, `web-design-guidelines`, `break-ui` |
 | Plan and build a feature | `brainstorming`, `writing-plans`, `test-driven-development` |
@@ -83,6 +84,7 @@ See [CATALOG.md](CATALOG.md) for every skill with a short description.
 
 ### Skills that need extra setup
 
+- **Design library:** `design-md-library` downloads its 134 reference design systems (about 4 MB) the first time you use it. Their licence does not allow republishing them here.
 - **SEO:** install the whole `seo` category, because the skills share files. The scripts also need the Python packages in `seo/requirements.txt`; see [claude-seo](https://github.com/AgriciDaniel/claude-seo).
 - **Academic pipeline:** `academic-paper`, `academic-paper-reviewer`, `academic-pipeline`, `deep-research` and `sr-screener` expect a copy of [academic-research-skills](https://github.com/imbad0202/academic-research-skills) in your home folder.
 - **Software engineering:** install the whole `software-engineering` category, because several of its skills hand over to each other.

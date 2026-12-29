@@ -1,6 +1,6 @@
 # Skill catalogue
 
-All 284 skills by category. Descriptions are shortened from each skill's own file.
+All 285 skills by category. Descriptions are shortened from each skill's own file.
 
 ## 1. Design direction
 
@@ -21,6 +21,7 @@ Overall look and feel, page design and prototyping.
 | [ui-research](skills/01-design-direction/ui-research/SKILL.md) | Research a UI question before building — open the products, open-source components, and docs that solve it best, measure what they do (states… |
 | [prototype](skills/01-design-direction/prototype/SKILL.md) | Build multiple genuinely different versions of a UI piece you describe, rendered behind a visual picker so you can flip through them live and… |
 | [learn-taste](skills/01-design-direction/learn-taste/SKILL.md) | Turn a session's design corrections into rules, with their why, in DESIGN.md, a project skill, or a lint check. |
+| [design-md-library](skills/01-design-direction/design-md-library/SKILL.md) | Look up design systems analysed from 130+ well-known sites for real colour, type, spacing and component values. |
 
 ## 2. Motion and interaction
 
