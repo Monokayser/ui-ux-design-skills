@@ -1,0 +1,5 @@
+Source: https://github.com/imbad0202/academic-research-skills
+Path: deep-research
+Commit: d6dd43153fb7540e4b141083332ab8de115af928
+Installed: 2026-12-29
+Note: install note added to SKILL.md after the frontmatter.

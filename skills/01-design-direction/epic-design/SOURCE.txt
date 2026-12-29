@@ -1,0 +1,5 @@
+Source: https://github.com/alirezarezvani/claude-skills
+Path: engineering-team/skills/epic-design
+Commit: 40b19f35dbeb989f87fae219f700cbc7af635a61
+Installed: 2026-12-29
+Note: python3 changed to python in the instructions.

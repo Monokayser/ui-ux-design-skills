@@ -1,0 +1,5 @@
+Source: https://github.com/alirezarezvani/claude-skills
+Path: marketing-skill/skills/source-audit
+Commit: 40b19f35dbeb989f87fae219f700cbc7af635a61
+Installed: 2026-12-29
+Note: paths adapted for this computer where needed.

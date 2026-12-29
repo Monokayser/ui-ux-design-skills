@@ -1,0 +1,5 @@
+Source: https://github.com/bytedance/deer-flow
+Path: skills/public/systematic-literature-review
+Commit: 399b0f1881f0317c8a08b7831021b670cdf57bc7
+Installed: 2026-12-29
+Note: paths adapted for this computer where needed.

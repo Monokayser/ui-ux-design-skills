@@ -1,0 +1,4 @@
+Source: https://github.com/lemomo-ai/lemo-opuscar
+Path: plugin/skills/lemo-opuscar
+Commit: 439b98af08b04400f8fd8a8dd19cd773c0c96532
+Installed: 2026-12-29

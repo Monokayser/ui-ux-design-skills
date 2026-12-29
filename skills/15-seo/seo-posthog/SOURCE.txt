@@ -1,0 +1,2 @@
+Source: https://github.com/AgriciDaniel/claude-seo
+Commit: not recorded

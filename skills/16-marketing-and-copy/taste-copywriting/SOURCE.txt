@@ -1,0 +1,4 @@
+Source: https://github.com/Leonxlnx/taste-skill
+Path: skills/taste-copywriting
+Commit: 033b4aa63209158a6a8dd90c8a20bc2e782efbca
+Installed: 2026-12-29

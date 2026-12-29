@@ -1,0 +1,2 @@
+Source: https://github.com/conorbronsdon/avoid-ai-writing
+Commit: not recorded

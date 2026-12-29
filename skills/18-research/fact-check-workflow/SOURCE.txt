@@ -1,0 +1,5 @@
+Source: https://github.com/jamditis/claude-skills-journalism
+Path: journalism-core/skills/fact-check-workflow
+Commit: a3571988d7be4e9d70e677006e313e72fe4e8328
+Installed: 2026-12-29
+Note: paths adapted for this computer where needed.

@@ -1,0 +1,5 @@
+Source: https://github.com/google-deepmind/science-skills
+Path: skills/literature_search_arxiv
+Commit: 370f8f33e5bb27dffe8289ea9bdec436686613ce
+Installed: 2026-12-29
+Note: paths adapted for this computer where needed.

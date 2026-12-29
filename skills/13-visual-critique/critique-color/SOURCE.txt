@@ -1,0 +1,4 @@
+Source: https://github.com/Owl-Listener/designer-skills
+Path: visual-critique/skills/critique-color
+Commit: 42241ae6e1f74a536a731923b4ea3ec24a3a6a43
+Installed: 2026-12-29

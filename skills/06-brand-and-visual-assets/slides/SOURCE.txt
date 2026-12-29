@@ -1,0 +1,4 @@
+Source: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill
+Path: .claude/skills/slides
+Commit: c5bf3c9af7498dd38ffc0cf74b3c244208d42ea6
+Installed: 2026-12-29

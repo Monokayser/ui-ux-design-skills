@@ -1,0 +1,27 @@
+{
+  "_about": "Words and phrases over-represented in LLM-written prose (e.g. Liang et al. 2024; Kobak et al. 2024 'excess vocabulary'). Each one is common in normal human writing too - only density across a passage means anything.",
+  "words": [
+    "delve", "delves", "delving", "tapestry", "intricate", "intricacies", "pivotal",
+    "underscore", "underscores", "underscoring", "showcase", "showcasing", "showcases",
+    "multifaceted", "realm", "meticulous", "meticulously", "commendable", "noteworthy",
+    "garnered", "burgeoning", "ever-evolving", "unwavering", "seamless", "seamlessly",
+    "holistic", "groundbreaking", "transformative", "unparalleled", "harnessing",
+    "fostering", "elevate", "embark", "invaluable", "nuanced", "paramount", "testament",
+    "beacon", "synergy", "synergistic", "revolutionize", "revolutionizing", "unveil",
+    "unveiling", "intriguing", "notably", "furthermore", "moreover", "additionally",
+    "crucial", "vital", "robust", "comprehensive", "leverage", "leveraging"
+  ],
+  "phrases": [
+    "it is worth noting", "it's worth noting", "it is important to note",
+    "it's important to note", "plays a crucial role", "plays a pivotal role",
+    "plays a vital role", "a testament to", "navigate the complexities",
+    "paving the way", "pave the way", "shed light on", "sheds light on",
+    "in the realm of", "the evolving landscape", "rapidly evolving landscape",
+    "in today's rapidly", "a myriad of", "a plethora of", "delve into", "delves into",
+    "underscores the importance", "highlights the importance", "offers valuable insights",
+    "provides valuable insights", "a comprehensive overview", "a deeper understanding",
+    "in conclusion,", "in summary,", "overall,", "not only", "serves as a",
+    "stands as a", "the intricate interplay", "holds great promise", "holds immense potential",
+    "opens new avenues", "opening new avenues", "at the forefront of", "cutting-edge"
+  ]
+}

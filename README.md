@@ -3,88 +3,86 @@
 </p>
 
 <p align="center">
-  A curated collection that helps Claude design, build and review interfaces for web, mobile and desktop.
+  254 skills that help Claude design, build and review interfaces, plus SEO, writing, research and development.
 </p>
 
 <p align="center">
   <a href="#install"><b>Install</b></a> ·
-  <a href="#skills">Browse the skills</a> ·
+  <a href="CATALOG.md">Browse all skills</a> ·
   <a href="#suggested-workflow">Workflow</a> ·
   <a href="THIRD_PARTY_NOTICES.md">Credits</a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Skills-22-1f2937?style=flat-square&labelColor=1f2937" alt="Skills 22">
+  <img src="https://img.shields.io/badge/Skills-254-1f2937?style=flat-square&labelColor=1f2937" alt="Skills 254">
   <img src="https://img.shields.io/badge/Claude_Code-1f2937?style=flat-square&labelColor=1f2937&logo=claude&logoColor=white" alt="Claude Code">
   <img src="https://img.shields.io/badge/Windows,_macOS,_Linux-1f2937?style=flat-square&labelColor=1f2937" alt="Windows, macOS, Linux">
 </p>
 
 **Collected and organised by S. M. Monowar Kayser** ([@Monokayser](https://github.com/Monokayser)).
-The skills themselves were written by their original authors, who are credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+Almost all of the skills were written by other authors, who are credited in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
 
 ## Install
 
 Clone the repository, then run the installer from its folder.
 
+**Installing by category is recommended.** Claude reads a short description of every installed skill, so all 254 at once can crowd out the ones you need.
+
 Windows (PowerShell):
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File .\install.ps1
+powershell -ExecutionPolicy Bypass -File .\install.ps1 -Category design-direction
 ```
 
 macOS, Linux or Git Bash:
 
 ```sh
-sh install.sh
+sh install.sh design-direction
 ```
 
-This copies the skills to `~/.claude/skills`, where Claude Code finds them in every project. Skills you already have are skipped. To install one category, add part of its name: `-Category gsap` in PowerShell, or `sh install.sh gsap`. To replace existing copies, use `-Force` or `FORCE=1`; the old ones are backed up first.
+Use any part of a category name from the table below, or leave it out to install everything. Skills are copied to `~/.claude/skills`, where Claude Code finds them in every project. Skills you already have are skipped. To replace existing copies, use `-Force` or `FORCE=1`; the old ones are backed up first.
 
 ## Skills
 
-### 1. Design direction
-| Skill | Use it for |
-|---|---|
-| [frontend-design](skills/1-design-direction/frontend-design/SKILL.md) | Distinctive visual direction that avoids a templated look |
-| [ui-ux-pro-max](skills/1-design-direction/ui-ux-pro-max/SKILL.md) | Searchable styles, palettes, font pairings and UX rules for 23 stacks (needs Python 3) |
-| [impeccable](skills/1-design-direction/impeccable/SKILL.md) | Critique, audit, polish, layout, typography and colour |
+| Category | Skills | What it covers |
+|---|---|---|
+| [1. Design direction](CATALOG.md#1-design-direction) | 13 | Overall look and feel, page design and prototyping |
+| [2. Motion and interaction](CATALOG.md#2-motion-and-interaction) | 10 | Animation, gestures and interface detail |
+| [3. GSAP animation](CATALOG.md#3-gsap-animation) | 8 | Official GSAP skills for web animation |
+| [4. Quality and accessibility](CATALOG.md#4-quality-and-accessibility) | 6 | Reviews, testing and WCAG checks |
+| [5. Platforms](CATALOG.md#5-platforms) | 6 | iPhone, iPad, Android, Mac and mobile web |
+| [6. Brand and visual assets](CATALOG.md#6-brand-and-visual-assets) | 10 | Logos, brand systems, banners, slides and art |
+| [7. UI design](CATALOG.md#7-ui-design) | 19 | Colour, type, spacing, layout and visual perception |
+| [8. Interaction design](CATALOG.md#8-interaction-design) | 22 | Forms, navigation, feedback and the laws of UX |
+| [9. Design systems](CATALOG.md#9-design-systems) | 11 | Tokens, components, themes and governance |
+| [10. Design research](CATALOG.md#10-design-research) | 14 | Interviews, personas, surveys and synthesis |
+| [11. UX strategy](CATALOG.md#11-ux-strategy) | 12 | Briefs, principles, metrics and vision |
+| [12. Prototyping and testing](CATALOG.md#12-prototyping-and-testing) | 10 | Wireframes, flows and usability tests |
+| [13. Visual critique](CATALOG.md#13-visual-critique) | 7 | Focused critiques of a rendered screen |
+| [14. Design ops](CATALOG.md#14-design-ops) | 16 | Handoff, reviews, case studies and team process |
+| [15. SEO](CATALOG.md#15-seo) | 34 | Audits, content, schema, local and technical SEO |
+| [16. Marketing and copy](CATALOG.md#16-marketing-and-copy) | 6 | Copywriting, conversion and experiments |
+| [17. Academic and human writing](CATALOG.md#17-academic-and-human-writing) | 16 | Papers, peer review, citations and natural prose |
+| [18. Research and analysis](CATALOG.md#18-research-and-analysis) | 23 | Literature, sources, data and evidence |
+| [19. Development](CATALOG.md#19-development) | 8 | React, React Native, Vercel and MCP |
+| [20. Work and learning](CATALOG.md#20-work-and-learning) | 3 | Internal communication and learning aids |
 
-### 2. Motion and interaction
-| Skill | Use it for |
-|---|---|
-| [emil-design-eng](skills/2-motion-and-interaction/emil-design-eng/SKILL.md) | New animations and fine interface detail |
-| [apple-design](skills/2-motion-and-interaction/apple-design/SKILL.md) | Fluid, physical, Apple-style motion on the web |
-| [improve-animations](skills/2-motion-and-interaction/improve-animations/SKILL.md) | Reviewing and fixing existing motion |
-| [gestures](skills/2-motion-and-interaction/gestures/SKILL.md) | Drag, swipe and sheet interactions |
-| [pick-ui-library](skills/2-motion-and-interaction/pick-ui-library/SKILL.md) | Choosing a UI library (runs only when you call it) |
+See [CATALOG.md](CATALOG.md) for every skill with a short description.
 
-### 3. GSAP animation
-| Skill | Use it for |
-|---|---|
-| [gsap-core](skills/3-gsap-animation/gsap-core/SKILL.md) | Tweens, easing, stagger, reduced motion |
-| [gsap-timeline](skills/3-gsap-animation/gsap-timeline/SKILL.md) | Sequenced animation |
-| [gsap-scrolltrigger](skills/3-gsap-animation/gsap-scrolltrigger/SKILL.md) | Scroll effects, pinning and parallax |
-| [gsap-react](skills/3-gsap-animation/gsap-react/SKILL.md) | GSAP in React and Next.js |
-| [gsap-plugins](skills/3-gsap-animation/gsap-plugins/SKILL.md) | Flip, Draggable, SplitText, SVG and more |
+### Good starting points
 
-### 4. Quality and accessibility
-| Skill | Use it for |
+| Goal | Skills |
 |---|---|
-| [accessibility](skills/4-quality-and-accessibility/accessibility/SKILL.md) | WCAG 2.2 audits and fixes |
-| [web-design-guidelines](skills/4-quality-and-accessibility/web-design-guidelines/SKILL.md) | Reviewing UI code against Vercel's guidelines |
-| [break-ui](skills/4-quality-and-accessibility/break-ui/SKILL.md) | Stress-testing UI with worst-case data |
-| [fix-layout-shift](skills/4-quality-and-accessibility/fix-layout-shift/SKILL.md) | Content that jumps while loading |
+| Design a new interface | `frontend-design`, `ui-ux-pro-max`, `impeccable` |
+| Add motion | `emil-design-eng`, `gsap-core` |
+| Check quality | `accessibility`, `web-design-guidelines`, `break-ui` |
+| Build for a platform | `ios-design-guidelines`, `android-design-guidelines`, `macos-design-guidelines` |
 
-### 5. Platforms
-| Skill | Use it for |
-|---|---|
-| [ios-design-guidelines](skills/5-platforms/ios-design-guidelines/SKILL.md) | iPhone apps |
-| [ipados-design-guidelines](skills/5-platforms/ipados-design-guidelines/SKILL.md) | iPad apps |
-| [android-design-guidelines](skills/5-platforms/android-design-guidelines/SKILL.md) | Android apps and Material Design 3 |
-| [macos-design-guidelines](skills/5-platforms/macos-design-guidelines/SKILL.md) | Mac apps |
-| [mobile-native](skills/5-platforms/mobile-native/SKILL.md) | Making a web app feel native on a phone |
+### Skills that need extra setup
 
-For Windows desktop apps, `ui-ux-pro-max` covers WPF, WinUI and UWP.
+- **SEO:** install the whole `seo` category, because the skills share files. The scripts also need the Python packages in `seo/requirements.txt`; see [claude-seo](https://github.com/AgriciDaniel/claude-seo).
+- **Academic pipeline:** `academic-paper`, `academic-paper-reviewer`, `academic-pipeline`, `deep-research` and `sr-screener` expect a copy of [academic-research-skills](https://github.com/imbad0202/academic-research-skills) in your home folder.
+- **Figma:** not included, because its terms do not clearly allow redistribution. Get the skills from [Figma's repository](https://github.com/figma/mcp-server-guide).
 
 ## Suggested workflow
 
@@ -95,4 +93,8 @@ For Windows desktop apps, `ui-ux-pro-max` covers WPF, WinUI and UWP.
 
 ## Updating
 
-The skills are fixed copies and don't update themselves. Each folder's `SOURCE.txt` gives the original repository, path and commit to compare against.
+The skills are fixed copies and don't update themselves. Each folder's `SOURCE.txt` gives the original source and, where recorded, the commit to compare against.
+
+## Licences
+
+Each skill keeps its own licence. Most are MIT or Apache 2.0, but a few are for **non-commercial use only**. See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) before using them commercially.
