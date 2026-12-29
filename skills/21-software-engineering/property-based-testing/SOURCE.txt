@@ -1,0 +1,4 @@
+Source: https://github.com/trailofbits/skills
+Path: plugins/property-based-testing/skills/property-based-testing
+Commit: c8b882174a4a67ef0ff56ea9eb1f02fd62e764e5
+Installed: 2026-12-29

@@ -1,6 +1,6 @@
 # Skill catalogue
 
-All 254 skills by category. Descriptions are shortened from each skill's own file.
+All 284 skills by category. Descriptions are shortened from each skill's own file.
 
 ## 1. Design direction
 
@@ -395,3 +395,40 @@ Internal communication and learning aids.
 | [internal-comms](skills/20-work-and-learning/internal-comms/SKILL.md) | A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. |
 | [academy-guide](skills/20-work-and-learning/academy-guide/SKILL.md) | Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses… |
 | [discernment-nudge](skills/20-work-and-learning/discernment-nudge/SKILL.md) | After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans… |
+
+## 21. Software engineering
+
+Planning, testing, debugging, review, architecture, security and release.
+
+| Skill | What it does |
+|---|---|
+| [brainstorming](skills/21-software-engineering/brainstorming/SKILL.md) | Use when starting a feature, project or significant change whose goal, requirements or approach is not settled yet, to work out what is wanted… |
+| [grill-me](skills/21-software-engineering/grill-me/SKILL.md) | A relentless interview to sharpen a plan or design. |
+| [grilling](skills/21-software-engineering/grilling/SKILL.md) | Grill the user relentlessly about a plan, decision, or idea. |
+| [spec-driven-development](skills/21-software-engineering/spec-driven-development/SKILL.md) | Creates specs before coding. |
+| [writing-plans](skills/21-software-engineering/writing-plans/SKILL.md) | Use when you have a spec or requirements for a multi-step task, before touching code |
+| [executing-plans](skills/21-software-engineering/executing-plans/SKILL.md) | Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no… |
+| [subagent-driven-development](skills/21-software-engineering/subagent-driven-development/SKILL.md) | Use when executing implementation plans with independent tasks in the current session |
+| [test-driven-development](skills/21-software-engineering/test-driven-development/SKILL.md) | Use when implementing any feature or bugfix, before writing implementation code |
+| [property-based-testing](skills/21-software-engineering/property-based-testing/SKILL.md) | Writes, reviews, and debugs property-based tests — Hypothesis, fast-check, proptest, jqwik, rapid, and Echidna or Medusa for Solidity invariants. |
+| [systematic-debugging](skills/21-software-engineering/systematic-debugging/SKILL.md) | Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes |
+| [verification-before-completion](skills/21-software-engineering/verification-before-completion/SKILL.md) | Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and… |
+| [requesting-code-review](skills/21-software-engineering/requesting-code-review/SKILL.md) | Use when completing tasks, implementing major features, or before merging to verify work meets requirements |
+| [receiving-code-review](skills/21-software-engineering/receiving-code-review/SKILL.md) | Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable … |
+| [differential-review](skills/21-software-engineering/differential-review/SKILL.md) | Performs security-focused differential review of code changes. |
+| [code-simplification](skills/21-software-engineering/code-simplification/SKILL.md) | Simplifies code for clarity. |
+| [codebase-design](skills/21-software-engineering/codebase-design/SKILL.md) | Shared vocabulary for designing deep modules. |
+| [domain-modeling](skills/21-software-engineering/domain-modeling/SKILL.md) | Build and sharpen a project's domain model. |
+| [improve-codebase-architecture](skills/21-software-engineering/improve-codebase-architecture/SKILL.md) | Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. |
+| [api-and-interface-design](skills/21-software-engineering/api-and-interface-design/SKILL.md) | Guides stable API and interface design. |
+| [security-and-hardening](skills/21-software-engineering/security-and-hardening/SKILL.md) | Hardens code against vulnerabilities. |
+| [performance-optimization](skills/21-software-engineering/performance-optimization/SKILL.md) | Optimizes application performance across frontend, backend, queries, and databases. |
+| [observability-and-instrumentation](skills/21-software-engineering/observability-and-instrumentation/SKILL.md) | Instruments code so production behavior is visible and diagnosable. |
+| [documentation-and-adrs](skills/21-software-engineering/documentation-and-adrs/SKILL.md) | Records decisions and documentation, and detects when documentation has drifted from the code it describes. |
+| [using-git-worktrees](skills/21-software-engineering/using-git-worktrees/SKILL.md) | Use when starting feature work that needs isolation from current workspace or before executing implementation plans - ensures an isolated… |
+| [finishing-a-development-branch](skills/21-software-engineering/finishing-a-development-branch/SKILL.md) | Use when implementation is complete, all tests pass, and you need to decide how to integrate the work |
+| [git-workflow-and-versioning](skills/21-software-engineering/git-workflow-and-versioning/SKILL.md) | Structures git workflow practices. |
+| [ci-cd-and-automation](skills/21-software-engineering/ci-cd-and-automation/SKILL.md) | Automates CI/CD pipeline setup. |
+| [shipping-and-launch](skills/21-software-engineering/shipping-and-launch/SKILL.md) | Prepares production launches. |
+| [deprecation-and-migration](skills/21-software-engineering/deprecation-and-migration/SKILL.md) | Manages deprecation and migration. |
+| [modern-python](skills/21-software-engineering/modern-python/SKILL.md) | Configures Python projects with modern tooling (uv, ruff, ty). |

@@ -4,6 +4,8 @@ Except for `human-writing`, every skill here was written by the authors below, n
 
 **Non-commercial skills:** `academic-paper`, `academic-paper-reviewer`, `academic-pipeline`, `deep-research`, `sr-screener` and the `lemo-opuscar` docs are licensed CC BY-NC 4.0. Check their licences before any commercial use.
 
+**Share-alike skills:** `differential-review`, `modern-python` and `property-based-testing` are licensed CC BY-SA 4.0, and so are the modified versions here. Credit Trail of Bits and keep that licence if you share your own changes.
+
 | Skill | Source or author | Licence | Commit |
 |---|---|---|---|
 | [frontend-design](skills/01-design-direction/frontend-design) | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | `719bc4d` |
@@ -260,6 +262,36 @@ Except for `human-writing`, every skill here was written by the authors below, n
 | [internal-comms](skills/20-work-and-learning/internal-comms) | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | `719bc4d` |
 | [academy-guide](skills/20-work-and-learning/academy-guide) | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | `719bc4d` |
 | [discernment-nudge](skills/20-work-and-learning/discernment-nudge) | [anthropics/skills](https://github.com/anthropics/skills) | Apache-2.0 | `719bc4d` |
+| [brainstorming](skills/21-software-engineering/brainstorming) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [grill-me](skills/21-software-engineering/grill-me) | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | `558baad` |
+| [grilling](skills/21-software-engineering/grilling) | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | `558baad` |
+| [spec-driven-development](skills/21-software-engineering/spec-driven-development) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [writing-plans](skills/21-software-engineering/writing-plans) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [executing-plans](skills/21-software-engineering/executing-plans) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [subagent-driven-development](skills/21-software-engineering/subagent-driven-development) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [test-driven-development](skills/21-software-engineering/test-driven-development) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [property-based-testing](skills/21-software-engineering/property-based-testing) | [trailofbits/skills](https://github.com/trailofbits/skills) | CC BY-SA 4.0 | `c8b8821` |
+| [systematic-debugging](skills/21-software-engineering/systematic-debugging) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [verification-before-completion](skills/21-software-engineering/verification-before-completion) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [requesting-code-review](skills/21-software-engineering/requesting-code-review) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [receiving-code-review](skills/21-software-engineering/receiving-code-review) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [differential-review](skills/21-software-engineering/differential-review) | [trailofbits/skills](https://github.com/trailofbits/skills) | CC BY-SA 4.0 | `c8b8821` |
+| [code-simplification](skills/21-software-engineering/code-simplification) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [codebase-design](skills/21-software-engineering/codebase-design) | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | `558baad` |
+| [domain-modeling](skills/21-software-engineering/domain-modeling) | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | `558baad` |
+| [improve-codebase-architecture](skills/21-software-engineering/improve-codebase-architecture) | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | `558baad` |
+| [api-and-interface-design](skills/21-software-engineering/api-and-interface-design) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [security-and-hardening](skills/21-software-engineering/security-and-hardening) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [performance-optimization](skills/21-software-engineering/performance-optimization) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [observability-and-instrumentation](skills/21-software-engineering/observability-and-instrumentation) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [documentation-and-adrs](skills/21-software-engineering/documentation-and-adrs) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [using-git-worktrees](skills/21-software-engineering/using-git-worktrees) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [finishing-a-development-branch](skills/21-software-engineering/finishing-a-development-branch) | [obra/superpowers](https://github.com/obra/superpowers) | MIT | `522986d` |
+| [git-workflow-and-versioning](skills/21-software-engineering/git-workflow-and-versioning) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [ci-cd-and-automation](skills/21-software-engineering/ci-cd-and-automation) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [shipping-and-launch](skills/21-software-engineering/shipping-and-launch) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [deprecation-and-migration](skills/21-software-engineering/deprecation-and-migration) | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | MIT | `702dac3` |
+| [modern-python](skills/21-software-engineering/modern-python) | [trailofbits/skills](https://github.com/trailofbits/skills) | CC BY-SA 4.0 | `c8b8821` |
 
 ## Changes from the originals
 
@@ -268,6 +300,8 @@ Except for `human-writing`, every skill here was written by the authors below, n
 - `seo`: the locally generated Python environment, browser downloads and runtime state were left out.
 - Install paths were changed to `$HOME/...` in: `academic-paper`, `academic-paper-reviewer`, `academic-pipeline`, `deep-research`, `literature-search-arxiv`, `seo`, `seo-backlinks`, `seo-content`, `seo-content-brief`, `seo-ecommerce`, `seo-geo`, `seo-local`, `seo-maps`, `source-audit`, `sr-screener`, `systematic-literature-review`.
 - `academic-paper`, `academic-paper-reviewer`, `academic-pipeline`, `deep-research` and `sr-screener` also carry an install note added after the frontmatter.
+- Skills from `obra/superpowers`: links written as `superpowers:<skill>` were changed to `<skill>`, because the skills are installed on their own rather than as a plugin. The `brainstorming` description was also narrowed to work that is not settled yet.
+- `differential-review`: the `allowed-tools` line was removed, so shell commands and file writes still ask for permission.
 - Some skills were adapted slightly when first installed, as recorded in their `SOURCE.txt`.
 
 ## Not included

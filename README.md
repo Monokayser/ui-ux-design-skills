@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  254 skills that help Claude design, build and review interfaces, plus SEO, writing, research and development.
+  284 skills that help Claude design, build and review interfaces, plan, test and ship software, and work on SEO, writing and research.
 </p>
 
 <p align="center">
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Skills-254-1f2937?style=flat-square&labelColor=1f2937" alt="Skills 254">
+  <img src="https://img.shields.io/badge/Skills-284-1f2937?style=flat-square&labelColor=1f2937" alt="Skills 284">
   <img src="https://img.shields.io/badge/Claude_Code-1f2937?style=flat-square&labelColor=1f2937&logo=claude&logoColor=white" alt="Claude Code">
   <img src="https://img.shields.io/badge/Windows,_macOS,_Linux-1f2937?style=flat-square&labelColor=1f2937" alt="Windows, macOS, Linux">
 </p>
@@ -26,7 +26,7 @@ Almost all of the skills were written by other authors, who are credited in [THI
 
 Clone the repository, then run the installer from its folder.
 
-**Installing by category is recommended.** Claude reads a short description of every installed skill, so all 254 at once can crowd out the ones you need.
+**Installing by category is recommended.** Claude reads a short description of every installed skill, so all 284 at once can crowd out the ones you need.
 
 Windows (PowerShell):
 
@@ -66,6 +66,7 @@ Use any part of a category name from the table below, or leave it out to install
 | [18. Research and analysis](CATALOG.md#18-research-and-analysis) | 23 | Literature, sources, data and evidence |
 | [19. Development](CATALOG.md#19-development) | 8 | React, React Native, Vercel and MCP |
 | [20. Work and learning](CATALOG.md#20-work-and-learning) | 3 | Internal communication and learning aids |
+| [21. Software engineering](CATALOG.md#21-software-engineering) | 30 | Planning, testing, debugging, review, architecture, security and release |
 
 See [CATALOG.md](CATALOG.md) for every skill with a short description.
 
@@ -76,12 +77,15 @@ See [CATALOG.md](CATALOG.md) for every skill with a short description.
 | Design a new interface | `frontend-design`, `ui-ux-pro-max`, `impeccable` |
 | Add motion | `emil-design-eng`, `gsap-core` |
 | Check quality | `accessibility`, `web-design-guidelines`, `break-ui` |
+| Plan and build a feature | `brainstorming`, `writing-plans`, `test-driven-development` |
+| Fix and review code | `systematic-debugging`, `code-simplification`, `differential-review` |
 | Build for a platform | `ios-design-guidelines`, `android-design-guidelines`, `macos-design-guidelines` |
 
 ### Skills that need extra setup
 
 - **SEO:** install the whole `seo` category, because the skills share files. The scripts also need the Python packages in `seo/requirements.txt`; see [claude-seo](https://github.com/AgriciDaniel/claude-seo).
 - **Academic pipeline:** `academic-paper`, `academic-paper-reviewer`, `academic-pipeline`, `deep-research` and `sr-screener` expect a copy of [academic-research-skills](https://github.com/imbad0202/academic-research-skills) in your home folder.
+- **Software engineering:** install the whole `software-engineering` category, because several of its skills hand over to each other.
 - **Figma:** not included, because its terms do not clearly allow redistribution. Get the skills from [Figma's repository](https://github.com/figma/mcp-server-guide).
 
 ## Suggested workflow
