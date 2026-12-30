@@ -1,0 +1,8 @@
+Author: S. M. Monowar Kayser
+Commit: not applicable
+Original text and code. The topics were gathered from four public reels, which are credited
+for the ideas. Their authors did not write, review or endorse this skill:
+- Charles Liu, "17 Design Polish Tips to Give Claude": https://www.facebook.com/reel/1719911526161013
+- Charles Liu, "20 Design Laws to Give Claude": https://www.facebook.com/reel/1178793264576048
+- Charles Liu, "10 Niche Design Hacks": https://www.facebook.com/reel/1115590641265228
+- Leo Hartman Gen AI Lab, "10 Design tips for better UI/UX": https://www.facebook.com/reel/1222448267398649

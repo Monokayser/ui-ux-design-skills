@@ -1,6 +1,6 @@
 # Skill catalogue
 
-All 285 skills by category. Descriptions are shortened from each skill's own file.
+All 286 skills by category. Descriptions are shortened from each skill's own file.
 
 ## 1. Design direction
 
@@ -62,6 +62,7 @@ Reviews, testing and WCAG checks.
 | Skill | What it does |
 |---|---|
 | [accessibility](skills/04-quality-and-accessibility/accessibility/SKILL.md) | Audit and improve web accessibility following WCAG 2.2 guidelines. |
+| [website-finesse](skills/04-quality-and-accessibility/website-finesse/SKILL.md) | Finishing pass that makes a website look and feel professionally designed: visual craft, motion, UX laws and pre-publish checks, with a live page audit. |
 | [web-design-guidelines](skills/04-quality-and-accessibility/web-design-guidelines/SKILL.md) | Review UI code for Web Interface Guidelines compliance. |
 | [break-ui](skills/04-quality-and-accessibility/break-ui/SKILL.md) | Try to break a piece of UI by feeding it worst-case data — long names, unbreakable emails, one-letter names, missing fields, huge counts, zero… |
 | [fix-layout-shift](skills/04-quality-and-accessibility/fix-layout-shift/SKILL.md) | Fix interfaces that move when they shouldn't, in one component or across a whole app — content that jumps when fonts, images, or data arrive… |

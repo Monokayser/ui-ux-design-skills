@@ -1,6 +1,6 @@
 # Third-party notices
 
-Except for `human-writing` and `design-md-library`, every skill here was written by the authors below, not by the collection author. Each folder has a `SOURCE.txt`, and a licence file where the source supplied one.
+Except for `human-writing`, `design-md-library` and `website-finesse`, every skill here was written by the authors below, not by the collection author. Each folder has a `SOURCE.txt`, and a licence file where the source supplied one.
 
 **Non-commercial skills:** `academic-paper`, `academic-paper-reviewer`, `academic-pipeline`, `deep-research`, `sr-screener` and the `lemo-opuscar` docs are licensed CC BY-NC 4.0. Check their licences before any commercial use.
 
@@ -41,6 +41,7 @@ Except for `human-writing` and `design-md-library`, every skill here was written
 | [gsap-performance](skills/03-gsap-animation/gsap-performance) | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT | `aed9cfd` |
 | [gsap-utils](skills/03-gsap-animation/gsap-utils) | [greensock/gsap-skills](https://github.com/greensock/gsap-skills) | MIT | `aed9cfd` |
 | [accessibility](skills/04-quality-and-accessibility/accessibility) | [addyosmani/web-quality-skills](https://github.com/addyosmani/web-quality-skills) | MIT | `afa8da9` |
+| [website-finesse](skills/04-quality-and-accessibility/website-finesse) | S. M. Monowar Kayser | Collection author's own; topics drawn from public reels by Charles Liu and Leo Hartman Gen AI Lab, linked in its `SOURCE.txt` | not applicable |
 | [web-design-guidelines](skills/04-quality-and-accessibility/web-design-guidelines) | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills) | MIT (stated in source README) | `18e8440` |
 | [break-ui](skills/04-quality-and-accessibility/break-ui) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `3ee2f06` |
 | [fix-layout-shift](skills/04-quality-and-accessibility/fix-layout-shift) | [emilkowalski/skills](https://github.com/emilkowalski/skills) | MIT | `3ee2f06` |
